@@ -1,28 +1,14 @@
 Welcome to the myrepo wiki!
-hfhkjvkljkkl
-
 
 ```bash
 #!/bin/bash
-
-### Job name
 #PBS -N XnameX
-### Keep Output and Error
 #PBS -j eo
-### Specify the number of nodes and thread (ppn) for your job.
 #PBS -l nodes=1:ppn=1
-### Tell PBS the anticipated run-time for your job, where walltime=HH:MM:SS.
 #PBS -l walltime=XhrsX:XmnsX:XscsX
-### Tell PBS the anticipated cpu-time for your job, where cput=HH:MM:SS
 #PBS -l cput=XhrsX:XmnsX:XscsX
-### To send email when the job is completed:
-
-#PBS -m abe
-### #PBS -M your@email.address
-#################################
-### Switch to the working directory;
 cd $PBS_O_WORKDIR
-### Run:
+# Your commands:
 XcommandX
 echo 'done'
 ```
