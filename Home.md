@@ -1,5 +1,7 @@
 Welcome to the myrepo wiki!
 
+اجرای چند ران با هم
+
 ```bash
 #!/bin/bash
 #PBS -N XnameX
