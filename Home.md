@@ -3,3 +3,9 @@ hfhkjvkljkkl
 
 
 v ghclnjkbkl
+
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
